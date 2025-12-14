@@ -1,0 +1,37 @@
+STEP 1: Folder structure to follow:
+mycl/
+  datasets/
+  benchmarks/
+  replay/
+  metrics/
+  trainer/
+  logging/
+  config/
+  registry.py
+  utils/
+
+STEP 2:  create __init__.py files in each of the folders to make this a package
+
+STEP 3: Test imports
+
+STEP 4: Why pytorch datasets exists 
+
+STEP 5: why __len__ and __getitem__ exist
+
+
+STEP N: at the end to convert it to package in itself
+myCL/                     ← repo root
+├── mycl/                 ← actual Python package
+│   ├── __init__.py
+│   ├── datasets/
+│   ├── benchmarks/
+│   ├── replay/
+│   ├── metrics/
+│   ├── trainer/
+│   ├── utils/
+│   ├── registry.py
+│   └── logging/
+│
+├── pyproject.toml
+├── README.md
+├── requirements.txt
